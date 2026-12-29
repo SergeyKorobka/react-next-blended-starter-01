@@ -1,5 +1,5 @@
 // Задача 1. Опишіть типи даних застосунку.
-// Поля й підказки — у коментарях. Подивіться на дані в server/db.seed.json.
+// Поля й підказки — у коментарях. Подивіться на дані в src/data/meetups.json.
 
 // CategoryId — union з шести рядків: "frontend", "backend", "ai", "devops", "design", "career"
 export type CategoryId = string;

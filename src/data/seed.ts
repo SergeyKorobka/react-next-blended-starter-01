@@ -1,4 +1,4 @@
-import seed from "../../server/db.seed.json";
+import seed from "./meetups.json";
 
 // Задача 1. Вкажіть тип даних через приведення: категорії — масив Category,
 // мітапи — масив Meetup. Імпортуйте типи через import type.

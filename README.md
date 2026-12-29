@@ -34,6 +34,6 @@ git switch -c task-1
 
 ## Що вже є в шаблоні
 
-типи-заготовки, дані мітапів у `server/db.seed.json`, обкладинки й аватари в `public/images`, усі компоненти з розміткою і стилями (без логіки), функції `formatDate` і `formatPrice` у `src/utils/format.ts`.
+типи-заготовки, дані мітапів у `src/data/meetups.json`, обкладинки й аватари в `public/images`, усі компоненти з розміткою і стилями (без логіки), функції `formatDate` і `formatPrice` у `src/utils/format.ts`.
 
 Місця для коду позначено коментарями «Задача N». Перед кожним PR: `npm run lint` і `npm run build` без помилок.
